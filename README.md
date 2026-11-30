@@ -58,6 +58,7 @@ This repository provides **100+ containerized services** across the following ca
 
 ### Monitoring & Analytics (12+)
 - Prometheus, Grafana, Netdata, Uptime Kuma, Matomo, Plausible, Umami
+- [SiteWatcher](network-tools/sitewatcher/) - Optional website monitoring stack with TLS and domain expiry checks.
 
 ### Communication (10)
 - Matrix Synapse, Element, Jitsi Meet, Mattermost
